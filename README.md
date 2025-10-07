@@ -1,4 +1,4 @@
-# eslint-plugin-spb-dog
+# eslint-plugin-spb-dog-test
 
 Plugin for standardizing code within a company
 
@@ -10,19 +10,19 @@ You'll first need to install [ESLint](https://eslint.org/):
 npm i eslint --save-dev
 ```
 
-Next, install `eslint-plugin-spb-dog`:
+Next, install `eslint-plugin-spb-dog-test`:
 
 ```sh
-npm install eslint-plugin-spb-dog --save-dev
+npm install eslint-plugin-spb-dog-test --save-dev
 ```
 
 ## Usage
 
-In your [configuration file](https://eslint.org/docs/latest/use/configure/configuration-files#configuration-file), import the plugin `eslint-plugin-spb-dog` and add `spb-dog` to the `plugins` key:
+In your [configuration file](https://eslint.org/docs/latest/use/configure/configuration-files#configuration-file), import the plugin `eslint-plugin-spb-dog-test` and add `spb-dog` to the `plugins` key:
 
 ```js
 import { defineConfig } from "eslint/config";
-import spb-dog from "eslint-plugin-spb-dog";
+import spb-dog from "eslint-plugin-spb-dog-test";
 
 export default defineConfig([
     {
@@ -38,7 +38,7 @@ Then configure the rules you want to use under the `rules` key.
 
 ```js
 import { defineConfig } from "eslint/config";
-import spb-dog from "eslint-plugin-spb-dog";
+import spb-dog from "eslint-plugin-spb-dog-test";
 
 export default defineConfig([
     {
